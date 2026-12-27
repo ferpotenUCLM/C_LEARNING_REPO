@@ -1,9 +1,0 @@
-int      1  (4 bytes)
-char     D  (1 byte)
-float    1.500000  (4 bytes)
-bool     1  (1 byte)
-double   1.55555555555555  (8 bytes)
-short    2  (2 bytes)
-unsigned 123  (4 bytes)
-long     12000000000  (8 bytes)
-global y = 5, PI = 3.1416

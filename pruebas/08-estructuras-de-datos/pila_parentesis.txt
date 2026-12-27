@@ -1,4 +1,0 @@
-{a[(b)]}   bien
-(]         mal
-((         mal
-v[f(x)]    bien

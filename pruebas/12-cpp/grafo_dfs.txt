@@ -1,7 +1,0 @@
-Número de vértices y de aristas, y después cada arista:
-Vértices adyacentes a 0: 1 2
-Vértices adyacentes a 1: 0 3
-Vértices adyacentes a 2: 0
-Vértices adyacentes a 3: 1
-0 1 3 2 
-Procesamiento finalizado
