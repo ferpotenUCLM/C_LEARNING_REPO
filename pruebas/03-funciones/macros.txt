@@ -1,6 +1,0 @@
-DOBLE_MAL(3 + 1) = 5 porque queda 3 + 1 * 2
-DOBLE(3 + 1) = 8
-MAX(v[1], v[2]) = 15
-UNIR(x, y) = 7
-El array tiene 6 elementos
-m = 6, i = 7 (esperabas 6)

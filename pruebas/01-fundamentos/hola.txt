@@ -1,2 +1,0 @@
-Hola mundo 1
-Hola mundo, sin salto de línea. Hola mundo 2

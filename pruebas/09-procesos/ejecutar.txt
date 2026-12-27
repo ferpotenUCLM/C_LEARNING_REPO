@@ -1,2 +1,0 @@
-Hola desde otro programa
-echo terminó con código 0

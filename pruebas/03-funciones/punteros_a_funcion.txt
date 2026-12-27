@@ -1,4 +1,0 @@
-suma: 10.0
-resta: 6.0
-producto: 16.0
-3 7 19 25 42 
