@@ -1,47 +1,35 @@
-//vector<type> name(n); siendo n el n�mero de elementos.
+// Mínimo de un vector
+// const vector<int>& evita copiar el vector entero en cada llamada.
+// entrada: 9\n3 7 4 2 1 5 8 10 9\n
 #include <iostream>
 #include <vector>
-
 using namespace std;
 
-void introducir_valores(vector<int>& arr){
-		cout << "Introduce valores en el vector :"<<endl;
-		for(int i=0;i<arr.size();i++){
-		cin >> arr[i];
-		}
+void introducir_valores(vector<int>& arr) {
+    for (size_t i = 0; i < arr.size(); i++) cin >> arr[i];
 }
-void imprimir_valores(vector<int> arr){
-	cout << "Output :" << endl;
-	for(int i=0;i<arr.size();i++){
-		cout << arr[i] << " ";
-	}
+
+void imprimir_valores(const vector<int>& arr) {
+    for (size_t i = 0; i < arr.size(); i++) cout << arr[i] << " ";
+    cout << endl;
 }
-void get_min(vector<int> arr,int& min){
-		int i = 1;
-		min = arr[0];
-		while(i<arr.size()){
-			if(arr[i] < min){
-				min = arr[i];
-			}
-			i++;
-		}
+
+int get_min(const vector<int>& arr) {
+    int v = arr[0];
+    for (size_t i = 1; i < arr.size(); i++) {
+        if (arr[i] < v) v = arr[i];
+    }
+    return v;
 }
-int main(){
-	
-	int size,min = 0;
-	cout <<"Introduce tamano de vector :"<< endl;
-	cin >> size;
-	cout << endl;
-	
-	vector<int> arr(size);
-	introducir_valores(arr);
-	cout << endl;
-	imprimir_valores(arr);
-	cout << endl;
-	get_min(arr,min);
-	cout << endl;
-	cout <<"min : "<< min << endl;
-	
-	
-return 0;
+
+int main() {
+    int size;
+    cout << "Tamaño del vector y sus valores:" << endl;
+    if (!(cin >> size) or size <= 0) return 1;
+
+    vector<int> arr(size);
+    introducir_valores(arr);
+    imprimir_valores(arr);
+    cout << "min: " << get_min(arr) << endl;
+    return 0;
 }

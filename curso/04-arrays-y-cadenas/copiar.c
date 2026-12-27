@@ -1,23 +1,13 @@
-//* strcpy(Destino, Fuente)
-//* Permite copiar una cadena de texto en otra. Debes considerar que la dimensión del array
-//* destino debe ser igual o mayor que el array origen y que además sobrescribe el contenido del
-//* destino (de existir).
-
+// strcpy(destino, fuente) copia también el \0
+// Corregido: "Programacion" tiene 12 letras, así que necesita 13 bytes y el array tenía 12.
 #include <stdio.h>
-#include <string.h> //! Recuerda incluir la nueva biblioteca
+#include <string.h>
 
-int main() {
+int main(void) {
+    char origen[] = "Programacion";
+    char destino[13];  // 12 letras + \0
 
-    char Origen[]= "Programacion";
-    //* Dado que programacion tiene 12 caracteres 
-    //* creamos el array destino de la misma dimension
-
-    char Destino[12];
-    //! Copiamos el contenido y lo mostramos
-
-    strcpy(Destino,Origen);
-    printf("%s",Destino);
-
-
+    strcpy(destino, origen);
+    printf("%s: %zu letras, %zu bytes\n", destino, strlen(destino), sizeof origen);
     return 0;
 }

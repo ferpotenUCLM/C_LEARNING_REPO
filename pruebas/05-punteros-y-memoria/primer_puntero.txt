@@ -1,0 +1,4 @@
+x vale 10 y *p vale 10
+Ahora x vale 99
+*p vale 20
+Tras intercambiar: x = 20, y = 99

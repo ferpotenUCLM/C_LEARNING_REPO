@@ -1,0 +1,5 @@
+x dentro del bloque: 2
+x fuera del bloque: 1
+id = 101
+id = 102
+id = 103

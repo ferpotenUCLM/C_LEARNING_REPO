@@ -1,40 +1,24 @@
-//* strcmp(Cadena1, Cadena2)
-//* Compara 2 cadenas de texto caracter a caracter, es case-sensitive (sensible a mayúsculas y
-//* minúsculas). Cuando se encuentra una diferencia, esta función devuelve un valor entero
-//* correspondiente a la diferencia de valor decimal según el código ASCII. El cual corresponde a
-//* la siguiente tabla.
-
-
-//?   Si Cadena1 es             Entonces devuelve
-//? Igual que Cadena2                   0
-//? Mayor que Cadena2                 n > 0
-//? Menor que Cadena2                 n < 0
-
+// strcmp(a, b): compara carácter a carácter, distinguiendo mayúsculas
+// Devuelve 0 si son iguales, negativo si a va antes y positivo si a va después.
+// Corregido: fflush(stdin) no está definido, y scanf("%s") sin límite desborda el búfer.
+// entrada: hola\nHola\n
 #include <stdio.h>
-#include <string.h> //? Recuerda incluir la nueva biblioteca
+#include <string.h>
 
+int main(void) {
+    char clave_secreta[] = "Hola";
+    char intento[128];
+    int intentos_restantes = 3;
 
-int main() {
-
-char ClaveSecreta[] = "Hola";
-char UsuarioDigito[128];
-int IntentosRestantes = 3;
-
-do{
-    printf("\n\n Escribe la clave secreta: ");
-    fflush(stdin);
-    scanf("%s",&UsuarioDigito);
-
-    //! Validacion de Contraseña
-
-    if (strcmp(ClaveSecreta,UsuarioDigito) == 0){
-        printf("\nBienvenido al sistema");
-        break;
-    }else{
-        IntentosRestantes--;
-        printf("Clave Secreta Incorrecta, le quedan: %i intentos",IntentosRestantes);
-    }
-} while (IntentosRestantes > 0);
-
-    return 0;
+    do {
+        printf("Escribe la clave secreta:\n");
+        if (scanf("%127s", intento) != 1) return 1;
+        if (strcmp(clave_secreta, intento) == 0) {
+            printf("Bienvenido al sistema\n");
+            return 0;
+        }
+        intentos_restantes--;
+        printf("Clave incorrecta, te quedan %d intentos\n", intentos_restantes);
+    } while (intentos_restantes > 0);
+    return 1;
 }

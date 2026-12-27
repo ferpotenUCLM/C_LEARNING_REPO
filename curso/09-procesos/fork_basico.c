@@ -1,22 +1,25 @@
-#include <unistd.h>
-#include <stdlib.h>
+// fork: un proceso se convierte en dos
+// Devuelve 0 en el hijo, el pid del hijo en el padre y -1 si falla.
+// Corregido: el hijo se buscaba con case 1, y fork devuelve 0. Adem√°s, los dos se quedaban en while(1).
+// salida: variable
 #include <stdio.h>
-int main(){
-int pid;
-switch(pid=fork()){
-case 1:
-	printf("Proceso hijo %d de padre %d",getpid(),getppid());
-	while(1);
-	break;
+#include <stdlib.h>
+#include <sys/wait.h>
+#include <unistd.h>
 
-case -1:
-	printf("Error en crear proceso");
-	//exit(1);
-	break;	
-default:
-	printf("Proceso padre %d cuyo padre ser· la terminal %d",getpid(),getppid());	
-	while(1);
-	break;
-}
-return 0;
+int main(void) {
+    pid_t pid = fork();
+
+    switch (pid) {
+        case -1:
+            perror("fork");
+            exit(1);
+        case 0:
+            printf("Proceso hijo %d de padre %d\n", getpid(), getppid());
+            exit(0);
+        default:
+            wait(NULL);  // recoge al hijo: si no, queda como zombi
+            printf("Proceso padre %d, cuyo padre es la terminal %d\n", getpid(), getppid());
+    }
+    return 0;
 }

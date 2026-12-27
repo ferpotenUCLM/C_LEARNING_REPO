@@ -1,0 +1,6 @@
+Introduce el tweet (máximo 280 caracteres)
+a: 7
+e: 3
+i: 1
+o: 2
+u: 2

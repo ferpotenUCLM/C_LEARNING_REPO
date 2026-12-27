@@ -1,0 +1,4 @@
+reservo 1000
+COPIO 1000 bytes
+muevo un puntero
+a: 0, b: 1000, c: 1000

@@ -1,0 +1,3 @@
+Imagen de 32768 bytes, 2 hallazgos
+JPEG en 11465, 650 bytes
+JPEG en 7717, 300 bytes

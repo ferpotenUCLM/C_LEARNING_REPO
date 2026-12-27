@@ -1,0 +1,9 @@
+Menú de áreas
+1. Cilindro
+2. Cuadrado
+3. Triángulo
+4. Trapecio
+5. Rectángulo
+Introduce una opción:
+Radio y altura:
+Área: 87.96

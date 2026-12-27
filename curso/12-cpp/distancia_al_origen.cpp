@@ -1,20 +1,14 @@
-#include <iostream>
+// Distancia de un punto al origen
+// Corregido: el enunciado pide una función que devuelva el resultado; antes lo guardaba en b. El bucle no terminaba nunca.
+// entrada: 634 371\n-31 -21\n-23 23\n
 #include <cmath>
+#include <iostream>
 using namespace std;
-void dist_or(double& a,double& b){
 
-b = pow(((a*a)+(b*b)), 1/2.); // d = raiz((a2-a1)^2 + (b2-b1)^2))
-// d = raiz((a-0)^2 + (b-0)^2)) en este caso centro pto (0,0).
-}
-int main(){
-	while(true){
-	double a,b = 0;
-	cin >> a ;
-	cin >> b ;
-	cout << "==RES==\n";
-	dist_or(a,b);
-	cout << b << endl;
-	cout << "-------.\n";
-	}
-return 0;
+double dist_or(double x, double y) { return sqrt(x * x + y * y); }
+
+int main() {
+    double a, b;
+    while (cin >> a >> b) cout << dist_or(a, b) << endl;
+    return 0;
 }

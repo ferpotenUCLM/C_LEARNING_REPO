@@ -1,40 +1,25 @@
-/*
-
-Eemplo contamos en unmero de vocales que aparecen en un tweet  en un tweet de 280 caracteres
-
-*/
+// Contar vocales en un tweet
+// Corregido: recorría los 280 bytes, incluida la basura que hay detrás del \0. Se para en el \0.
+// entrada: El murcielago volaba en la madrugada\n
+#include <ctype.h>
 #include <stdio.h>
-void contador(char tweet[280],int size);//Decalracion de funcion
+#include <string.h>
 
-int main(){
-	
-//variables declaracion	
-char tweet[280];
-int size = 0;
-printf("Introduce el tweet a analizar lenght max 180 caracteres \n");
-printf("\n");
-gets(tweet);
-
-printf("Tu tweet a analalizar es :\n   %s \n   ",tweet);
-printf("\n");
-size = sizeof(tweet);
-contador(tweet,size);	
+int contar(const char *tweet, char letra) {
+    int n = 0;
+    for (int i = 0; tweet[i] != '\0'; i++) {
+        if (tolower((unsigned char)tweet[i]) == letra) n++;
+    }
+    return n;
 }
-void contador(char tweet[280],int size){
-int i,contadordeAs;
 
-contadordeAs = 0;
-//logica del tweet
+int main(void) {
+    char tweet[281];
 
-for(i=0 ;i<size ;i++){
-	
-if(tweet[i] == 'a' || tweet[i] == 'A' ){
-	contadordeAs++;
-//	printf("%c \n",tweet[i]);
-}	
-}
-printf("\n");
-printf("Finalmente el numero de as/As es de %i\n",contadordeAs);
+    printf("Introduce el tweet (máximo 280 caracteres)\n");
+    if (fgets(tweet, sizeof tweet, stdin) == NULL) return 1;
+    tweet[strcspn(tweet, "\n")] = '\0';
 
-return;
+    for (const char *v = "aeiou"; *v; v++) printf("%c: %d\n", *v, contar(tweet, *v));
+    return 0;
 }

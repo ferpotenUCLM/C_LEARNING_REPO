@@ -1,0 +1,3 @@
+mini> hola mundo
+mini> 3
+mini> adiós

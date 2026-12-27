@@ -1,0 +1,3 @@
+strcmp: iguales
+==    : memorias distintas
+"casa" va antes de "perro"

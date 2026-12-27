@@ -1,0 +1,7 @@
+cubo  0: al      2
+cubo  4: el      2
+cubo  4: y       1
+cubo  5: b       2
+cubo  7: hilo    4
+cubo 11: espera  2
+cubo 12: a       2

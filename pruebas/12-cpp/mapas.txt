@@ -1,0 +1,7 @@
+a: 2
+al: 2
+b: 2
+el: 2
+espera: 2
+hilo: 4
+y: 1

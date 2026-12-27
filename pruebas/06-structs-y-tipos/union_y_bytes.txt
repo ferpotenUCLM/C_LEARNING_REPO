@@ -1,0 +1,2 @@
+0x11223344 en memoria: 44 33 22 11 -> little endian
+1.0f por dentro: 0x3f800000 (signo 0, exponente 127)

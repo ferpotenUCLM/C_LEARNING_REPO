@@ -1,0 +1,8 @@
+Diez tiradas de dado: 1 1 6 4 5 5 2 1 6 6
+1: 975 veces
+2: 1001 veces
+3: 979 veces
+4: 1027 veces
+5: 1024 veces
+6: 994 veces
+Baraja: 2 3 10 6 5 4 9 8 1 7

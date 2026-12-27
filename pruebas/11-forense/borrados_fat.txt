@@ -1,0 +1,4 @@
+LISTA   .TXT  14/10/2024 09:30    17 bytes
+?LAN    .TXT  16/10/2024 23:30    56 bytes  BORRADO
+  contenido recuperado: El intercambio es el jueves a las 22:30 en el muelle 7.
+FOTO    .DAT  17/10/2024 08:30   700 bytes

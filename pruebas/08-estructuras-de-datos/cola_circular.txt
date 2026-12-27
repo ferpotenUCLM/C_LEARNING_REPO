@@ -1,0 +1,10 @@
+meter 1: ok
+meter 2: ok
+meter 3: ok
+meter 4: ok
+meter 5: llena
+sale 1
+sale 2
+sale 3
+sale 4
+sale 6

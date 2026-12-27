@@ -1,0 +1,2 @@
+Preincremento:  a = 1, b = 1
+Postincremento: a = 1, b = 0

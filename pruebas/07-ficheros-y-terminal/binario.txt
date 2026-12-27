@@ -1,0 +1,5 @@
+El archivo ocupa 24 bytes
+Leído: id 2, saldo 20.0
+1: 100.5
+2: 70.0
+3: 999.9

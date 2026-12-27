@@ -1,0 +1,11 @@
+Elemento[0] = 100
+Elemento[1] = 101
+Elemento[2] = 102
+Elemento[3] = 103
+Elemento[4] = 104
+Elemento[5] = 105
+Elemento[6] = 106
+Elemento[7] = 107
+Elemento[8] = 108
+Elemento[9] = 109
+Ocupa 40 bytes y tiene 10 elementos

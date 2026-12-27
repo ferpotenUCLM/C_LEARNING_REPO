@@ -1,22 +1,18 @@
-//Ejercicio 1
+// Las cuatro operaciones con decimales
+// Corregido: comprueba el divisor antes de dividir.
+// entrada: 7 2\n
 #include <stdio.h>
 
-int main(){
-float suma,resta,division,multiplicacion;
-float a,b ;
-suma=resta=division=multiplicacion= 0;
-a = 0; 
-b = 0;
+int main(void) {
+    float a = 0, b = 0;
 
-printf("Introduce 2 numeros : \n");
-scanf("%f %f",&a,&b);
-printf("Los valores introducidos son A: %.2f y B: %.2f \n",a,b);
-suma = a+b;
-resta = a-b;
-division = a/b;
-multiplicacion = a*b;
-printf("Los resultados son suma: %.2f , resta: %.2f, division: %.2f, multiplicacion: %.2f",suma,resta,division,multiplicacion);
+    printf("Introduce 2 números:\n");
+    if (scanf("%f %f", &a, &b) != 2) return 1;
 
-
-return 0;	
+    printf("suma: %.2f, resta: %.2f, multiplicación: %.2f\n", a + b, a - b, a * b);
+    if (b != 0)
+        printf("división: %.2f\n", a / b);
+    else
+        printf("No se puede dividir entre 0\n");
+    return 0;
 }

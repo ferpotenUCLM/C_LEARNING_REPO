@@ -1,0 +1,3 @@
+El contenido de prueba.txt es:
+Primera línea
+Segunda línea

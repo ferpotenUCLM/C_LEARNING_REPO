@@ -1,41 +1,25 @@
+// Contar las aes de un archivo y pasarlo a mayúsculas
+// Corregido: al while le faltaban llaves (solo repetía el printf) y contador empezaba sin valor.
+#include <ctype.h>
 #include <stdio.h>
 
-int main(){
-char opcion;
-FILE *fd;
-char letra;
-int contador;
-char ubicacion[] = "C:\\Users\\ferna\\Documents\\Archivos C\\prueba123.txt";
-fd = fopen(ubicacion,"r");
-char archivo[5000];
+int main(void) {
+    const char *ruta = "aes.txt";
+    FILE *fd = fopen(ruta, "w+");  // crear, escribir y leer
+    if (fd == NULL) {
+        perror(ruta);
+        return 1;
+    }
+    fputs("La casa blanca de Ana\nestaba cerrada\n", fd);
+    rewind(fd);
 
-if(fd == NULL){
-	
-	printf("No existe");
-}
-else{
-printf("Entonces el archivo si existe en ubicacion %s\n",ubicacion);
-printf("\n");
-printf("\n");
-printf("\n");
-   while((letra = fgetc(fd)) != EOF)
-      printf("%c", letra); contador ++;
-      fflush(stdin);
-      archivo[contador] = letra;
-strupr(archivo);     
-printf("%s",archivo);      
-}
-
-/*
-printf("Elige una opcion entre todas :");
-scanf("%c",opcion);
-case 'M' :
-	
-case 'm' :	
-
-*/
-
-
-
-
+    int letra, contador = 0;
+    while ((letra = fgetc(fd)) != EOF) {
+        if (tolower(letra) == 'a') contador++;
+        putchar(toupper(letra));
+    }
+    fclose(fd);
+    remove(ruta);
+    printf("Hay %d aes\n", contador);
+    return 0;
 }

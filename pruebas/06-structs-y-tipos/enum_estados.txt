@@ -1,0 +1,6 @@
+rojo 30 s
+verde 25 s
+ámbar 4 s
+rojo 30 s
+verde 25 s
+ámbar 4 s

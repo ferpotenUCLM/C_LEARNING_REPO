@@ -1,39 +1,37 @@
-//* Operadores en C 
+# Operadores de C
 
+| Aritméticos | | Relacionales | |
+|---|---|---|---|
+| `+` | suma | `<` | menor que |
+| `-` | resta o cambio de signo | `>` | mayor que |
+| `*` | multiplicación | `<=` | menor o igual |
+| `/` | división (entera si ambos son enteros) | `>=` | mayor o igual |
+| `%` | resto de la división entera | `==` | igual a |
+| `++` `--` | sumar o restar 1 | `!=` | distinto de |
 
-        ***OPERADORES ARITMETICOS***
-OPERADOR        NOMBRE           SIGNIFICADO
-    +           Aditivo          Suma
-    -           Inverso          aditivo Resta
-    *           Producto         Multiplicación
-    /           Cociente         División
-    %           Módulo           Residuo de una división
-    ++          Incremento       Sumar 1
-    --          Decremento       Restar 1
+| Lógicos | | De bits | |
+|---|---|---|---|
+| `!` | no | `&` | y, bit a bit |
+| `&&` | y (si el primero es falso, no mira el segundo) | `\|` | o, bit a bit |
+| `\|\|` | o (si el primero es cierto, no mira el segundo) | `^` | o exclusivo |
+| `? :` | elige entre dos valores | `~` | invertir |
+| | | `<<` `>>` | desplazar |
 
-        ***OPERADORES RELACIONALES***
+Asignación compuesta: `+=` `-=` `*=` `/=` `%=` `&=` `|=` `^=` `<<=` `>>=`
 
-        OPERADOR     SIGNIFICADO
-        <             Menor que
-        >             Mayor que
-        <=            Menor o igual que
-        >=            Mayor o igual que
-        ==            Igual a
+## Precedencia, de mayor a menor
 
+1. `()` `[]` `->` `.` y `++` `--` detrás
+2. `!` `~` `-` unario, `*` puntero, `&` dirección, `sizeof`, conversiones, `++` `--` delante
+3. `*` `/` `%`
+4. `+` `-`
+5. `<<` `>>`
+6. `<` `<=` `>` `>=`
+7. `==` `!=`
+8. `&`, después `^`, después `|`
+9. `&&`, después `||`
+10. `? :`
+11. `=` y compuestas
+12. `,`
 
-        ***OPERADORES LOGICOS***
-
-OPERADOR           NOMBRE           SIGNIFICADO
-    !               NOT              Negación
-    &&              AND         “Y también” (intersección)
-    ||              OR             “ó” (unión)
-
-        ***OPERADORES DE ASIGNACION***
-    OPERADOR        SIGNIFICADO
-    =               Asignación
-    +=              Suma y asignación
-    -=              Resta y asignación
-    *=              Multiplicación y asignación
-    /=              División y asignación
-    %=              Módulo y asignación
-
+La trampa clásica: `x & 1 == 0` significa `x & (1 == 0)`. Escribe `(x & 1) == 0`.

@@ -1,22 +1,15 @@
-//Transformar aÒos a meses
-/*
-1 aÒo = 12 meses
-1 mes = 4 semanas 
-1 semana = 7 dÌas
-1 dÌa = 24 horas
-*/
-//digita aÒos con los que se har· la conversion
+// De a√±os a meses, semanas, d√≠as y horas
+// Corregido: un mes no son 4 semanas exactas (as√≠ un a√±o sal√≠a de 336 d√≠as). Se parte de los d√≠as del a√±o.
+// entrada: 2\n
 #include <stdio.h>
 
-int main(){
-float anos,ctmeses,ctsemanas,ctdias,cthoras;
+int main(void) {
+    double anos;
 
-printf("Introduce la cantidad en anos con los que se realizara la conversion :");
-scanf("%f",&anos);
-ctmeses = anos *12;
-ctsemanas = ctmeses *4;
-ctdias = ctsemanas *7;
-cthoras = ctdias * 24;
-printf("anos : %.2f meses: %.2f semanas: %.2f dias: %.2f horas: %.2f",anos,ctmeses,ctsemanas,ctdias,cthoras);
+    printf("Introduce la cantidad de a√±os:\n");
+    if (scanf("%lf", &anos) != 1) return 1;
 
+    double dias = anos * 365;
+    printf("a√±os: %.2f meses: %.2f semanas: %.2f d√≠as: %.2f horas: %.2f\n", anos, anos * 12, dias / 7, dias, dias * 24);
+    return 0;
 }

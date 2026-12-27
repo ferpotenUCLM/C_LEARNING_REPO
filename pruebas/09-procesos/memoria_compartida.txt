@@ -1,0 +1,1 @@
+Contador compartido: 40000

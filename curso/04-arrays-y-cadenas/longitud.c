@@ -1,19 +1,13 @@
-//* strlen(Cadena)
-//* Devuelve un entero que representa la longitud de una cadena de texto (incluyendo espacios
-//* en blanco, pero excluyendo el caracter nulo). 
-
+// strlen cuenta letras sin incluir el \0. sizeof da el tamaño del array entero.
+// entrada: murcielago\n
 #include <stdio.h>
-#include <string.h> //? Recuerda incluir la nueva biblioteca
+#include <string.h>
 
-int main() {
+int main(void) {
+    char texto[200];
 
-//? La dimension del array es 200, pero la cadena puede ser menor
-
-    char array[200];
-    printf("Escribe cualquier cosa\n");
-    fflush(stdin);
-    scanf("%s",&array);
-    printf("\n La longitud de la cadena digitada es: %i",strlen(array));
-
+    printf("Escribe cualquier palabra\n");
+    if (scanf("%199s", texto) != 1) return 1;
+    printf("strlen: %zu, sizeof: %zu\n", strlen(texto), sizeof texto);
     return 0;
 }

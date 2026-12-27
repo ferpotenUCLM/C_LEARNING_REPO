@@ -1,0 +1,3 @@
+Suma de los campos: 14 bytes
+desordenada: 24 bytes (b empieza en 8, d en 20)
+ordenada:    16 bytes

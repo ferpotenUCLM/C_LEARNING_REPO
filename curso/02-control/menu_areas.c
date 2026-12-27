@@ -1,82 +1,49 @@
-#include <stdio.h>
+// Menú de áreas con switch
+// Corregido: el área se guardaba en un int y perdía los decimales; faltaba la opción por defecto.
+// entrada: 1\n2 5\n
 #include <math.h>
-/* LIBRERIAS
-#include <string.h>
-#include <stdlib.h>
-*/
-#define PI 3.1416 //MACRO
-int y = 5 ; //Variable Global
-int main(){
-	int base = 0; // Variables locales
-	int suma = 0;
-	int lado = 0;
-	int area = 0;
-	int radio = 0;
-	int h = 0;
-	int base_menor = 0;
-	int opcion = 0;
-	
-	printf("Menu Programa areas : \n");
-	printf("1 . AREA DE UN CILINDRO  . \n");
-	printf("2 . AREA DE UN CUADRADO  . \n");
-	printf("3 . AREA DE UN TRIANGULO .\n");
-	printf("4 . AREA DE UN TRAPECIO  . \n");
-	printf("5 . AREA DE UN RECTANGULO. \n");
-	printf("Introduce una opcion     : \n");
-	scanf("%d", &opcion);
-	printf("Opcion seleccionada : %d .  \n",opcion);
-	switch(opcion){
-		case 1 :
-			printf("Area del ciclindro \n:");
-			printf("=========================================================================================================\n");
-			printf("Introduce radio: \n");
-			scanf("%d", &radio);
-			printf("Introduce altura: \n");
-			scanf("%d", &h);
-			area = (2*PI*radio*h)+(2*PI*pow(radio,2));
-			printf("Area : %d .",area);
-			break;
-		case 2 :
-			printf("Area del cuadrado \n:");
-			printf("==========================================================================================================\n");
-			printf("Introduce lado: \n");
-			scanf("%d", &lado);
-			area = pow(lado,2);
-			printf("Area : %d .",area);
-			break;
-		case 3 :
-			printf("Area del triangulo :");
-			printf("===========================================================================================================\n");
-			printf("Introduce base: \n");
-			scanf("%d", &base);
-			printf("Introduce altura: \n");
-			scanf("%d", &h);
-			area = (base*h)/2;
-			printf("Area : %d .",area);
-			break;	
-		case 4 :
-			printf("Area del trapecio \n:");
-			printf("===========================================================================================================\n");
-			printf("Introduce base: \n");
-			scanf("%d", &base);
-			printf("Introduce base menor: \n");
-			scanf("%d", &base_menor);
-			printf("Introduce altura: \n");
-			scanf("%d", &h);
-			area = ((base+base_menor)*h)/2;
-			printf("Area : %d .",area);
-			break;
-		case 5 :
-			printf("Area del rectangulo \n:");
-			printf("===========================================================================================================\n");
-			printf("Introduce lado: \n");
-			scanf("%d", &lado);
-			printf("Introduce altura: \n");
-			scanf("%d", &h);
-			area = lado*h;
-			printf("Area : %d .",area);
-			break;												
-	}
-	return 0;
-	
+#include <stdio.h>
+#define PI 3.1416
+
+int main(void) {
+    int opcion;
+    double a, b, h, area;
+
+    printf("Menú de áreas\n");
+    printf("1. Cilindro\n2. Cuadrado\n3. Triángulo\n4. Trapecio\n5. Rectángulo\n");
+    printf("Introduce una opción:\n");
+    if (scanf("%d", &opcion) != 1) return 1;
+
+    switch (opcion) {
+        case 1:
+            printf("Radio y altura:\n");
+            if (scanf("%lf %lf", &a, &h) != 2) return 1;
+            area = 2 * PI * a * h + 2 * PI * pow(a, 2);
+            break;
+        case 2:
+            printf("Lado:\n");
+            if (scanf("%lf", &a) != 1) return 1;
+            area = pow(a, 2);
+            break;
+        case 3:
+            printf("Base y altura:\n");
+            if (scanf("%lf %lf", &a, &h) != 2) return 1;
+            area = a * h / 2;
+            break;
+        case 4:
+            printf("Base mayor, base menor y altura:\n");
+            if (scanf("%lf %lf %lf", &a, &b, &h) != 3) return 1;
+            area = (a + b) * h / 2;
+            break;
+        case 5:
+            printf("Lado y altura:\n");
+            if (scanf("%lf %lf", &a, &h) != 2) return 1;
+            area = a * h;
+            break;
+        default:
+            printf("Esa opción no existe\n");
+            return 1;
+    }
+    printf("Área: %.2f\n", area);
+    return 0;
 }

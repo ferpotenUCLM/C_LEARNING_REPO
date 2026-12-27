@@ -1,0 +1,2 @@
+Partición 1: tipo 0x06 (FAT16), arrancable, inicio en el sector 8, 40 sectores
+Partición 2: tipo 0x83 (Linux), inicio en el sector 48, 16 sectores

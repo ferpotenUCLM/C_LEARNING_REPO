@@ -1,0 +1,6 @@
+Radio del círculo:
+El área del círculo es 12.57
+Base y altura del triángulo:
+El área del triángulo es 6.00
+Lado del cuadrado:
+El área del cuadrado es 25.00

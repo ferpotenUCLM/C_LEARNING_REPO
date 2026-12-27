@@ -1,0 +1,5 @@
+Alba     600444
+Bruno    600222
+Marta    600333
+Zoe      600111
+Marta está en la posición 2

@@ -1,12 +1,12 @@
-//operador interrogacion
-/*
-Condicion ? Expresion1: Espresion2
-*/
+// Operador condicional: condición ? si_cierto : si_falso
+// entrada: 7\n
 #include <stdio.h>
-int main(){
-	int numero;
-	puts("Escribe un numero por teclado a continuacion : \n");
-	scanf("%i",&numero);
-	(numero%2 == 0) ? printf("Es par\n") : printf("Es impar");
-	return 0;
+
+int main(void) {
+    int numero;
+
+    puts("Escribe un número:");
+    if (scanf("%d", &numero) != 1) return 1;
+    printf("%s\n", numero % 2 == 0 ? "Es par" : "Es impar");
+    return 0;
 }

@@ -1,20 +1,15 @@
-//* strcat(Destino, Fuente)
-//* Concatena (agrega) la cadena fuente en el destino. Debes considerar que la cadena destino
-//* debe tener un tamaño tal que pueda albergar la cadena resultante.
-
+// strcat(destino, fuente): añade fuente al final de destino
+// Corregido: el destino estaba sin inicializar y strcat busca su \0 para saber dónde seguir.
 #include <stdio.h>
-#include <string.h> //? Recuerda incluir la nueva biblioteca
+#include <string.h>
 
-int main() {
+int main(void) {
+    char cadena1[] = "Jorge", cadena2[] = "Ricardo";
+    char final[50] = "";  // cadena vacía: empieza en \0
 
-    char Cadena1[] = "Jorge",Cadena2[]="Ricardo";
-    char Final[50];
-
-    //* Concatenamos
-    strcat(Final,Cadena1);
-    strcat(Final,"-");
-    strcat(Final,Cadena2);
-    printf("%s",Final); //! Imprime 'Jorge-Ricardo'
-
+    strcat(final, cadena1);
+    strcat(final, "-");
+    strcat(final, cadena2);
+    printf("%s\n", final);  // Jorge-Ricardo
     return 0;
 }

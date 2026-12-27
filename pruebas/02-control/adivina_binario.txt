@@ -1,0 +1,6 @@
+Intento 1: ¿50? Más alto
+Intento 2: ¿75? Más bajo
+Intento 3: ¿62? Más alto
+Intento 4: ¿68? Más alto
+Intento 5: ¿71? Más alto
+Intento 6: ¿73? ¡Acierto en 6 intentos!

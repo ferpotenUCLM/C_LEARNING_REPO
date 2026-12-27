@@ -1,0 +1,4 @@
+Escribe la clave secreta:
+Clave incorrecta, te quedan 2 intentos
+Escribe la clave secreta:
+Bienvenido al sistema

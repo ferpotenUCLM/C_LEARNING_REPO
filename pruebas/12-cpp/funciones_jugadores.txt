@@ -1,0 +1,7 @@
+Bienvenido al programa
+Nombre y edad del jugador A:
+Ana tiene 20 años
+Nombre y edad del jugador B:
+Luis tiene 23 años
+El jugador B es mayor que el A
+Edad máxima: 23

@@ -1,0 +1,10 @@
+abro archivo
+abro conexión
+trabajo hecho
+cierro conexión
+cierro archivo
+abro archivo
+abro conexión
+cierro conexión
+cierro archivo
+capturado: algo ha ido mal

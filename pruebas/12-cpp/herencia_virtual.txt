@@ -1,0 +1,2 @@
+círculo: 3.14159
+rectángulo: 6

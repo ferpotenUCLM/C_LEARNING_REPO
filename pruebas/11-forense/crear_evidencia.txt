@@ -1,0 +1,1 @@
+evidencia.img: 32768 bytes, 64 sectores

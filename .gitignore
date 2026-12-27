@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.out
+evidencia.img
+recuperado_*.jpg
+/bin/

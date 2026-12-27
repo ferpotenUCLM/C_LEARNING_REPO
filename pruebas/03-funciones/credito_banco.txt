@@ -1,0 +1,4 @@
+Nombre:
+Edad, ingresos y ahorro:
+Marta, 35 años, ingresos 21000.0 y ahorro 500.0
+Préstamo concedido

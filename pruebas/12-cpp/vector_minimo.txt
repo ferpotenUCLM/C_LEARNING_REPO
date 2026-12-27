@@ -1,0 +1,3 @@
+Tamaño del vector y sus valores:
+3 7 4 2 1 5 8 10 9 
+min: 1

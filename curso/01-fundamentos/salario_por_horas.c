@@ -1,12 +1,13 @@
-//ej7 calcular salario horas trabajadas * sueldo hora
+// Salario = horas trabajadas * sueldo por hora
+// Corregido: horas y pago por hora se imprimían intercambiados.
+// entrada: 40 12.5\n
 #include <stdio.h>
 
-int main(){
-float salarioxhora,horas,dinerofinal;
+int main(void) {
+    float horas, por_hora;
 
-printf("Introduce la cantidad de horas trabajadas y a el sueldo por hora :");
-scanf("%f %f",&horas,&salarioxhora);
-dinerofinal = horas*salarioxhora ;
-printf("Sueldo final es de HORAS: %.2f  PAGOXHORA:%.2f  SALARIO FINAL: %.2f",salarioxhora,horas,dinerofinal);
-
+    printf("Horas trabajadas y sueldo por hora:\n");
+    if (scanf("%f %f", &horas, &por_hora) != 2) return 1;
+    printf("HORAS: %.2f  PAGO POR HORA: %.2f  SALARIO FINAL: %.2f\n", horas, por_hora, horas * por_hora);
+    return 0;
 }

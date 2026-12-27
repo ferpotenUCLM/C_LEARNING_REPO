@@ -1,0 +1,3 @@
+Edad (0 a 120): Eso no es un número.
+Edad (0 a 120): Fuera de rango.
+Edad (0 a 120): Edad correcta: 42
