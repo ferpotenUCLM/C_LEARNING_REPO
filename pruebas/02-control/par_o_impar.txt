@@ -1,2 +1,0 @@
-Escribe un número:
-Es impar

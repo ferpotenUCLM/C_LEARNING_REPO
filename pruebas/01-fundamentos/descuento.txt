@@ -1,2 +1,0 @@
-Introduce el precio del producto:
-Precio: 80.00, con el descuento queda en 68.00, total descontado: 12.00

@@ -1,4 +1,0 @@
-raton       3 x   12.50
-Línea 3 no válida: teclado,mal,30
-monitor     2 x  149.99
-Total: 337.48

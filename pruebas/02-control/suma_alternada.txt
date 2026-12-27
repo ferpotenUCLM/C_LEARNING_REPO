@@ -1,2 +1,0 @@
-Dame un número para llegar:
-El resultado acumulado es 4
