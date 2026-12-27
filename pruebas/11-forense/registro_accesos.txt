@@ -1,3 +1,0 @@
-203.0.113.7    4 fallos  <- entró tras varios fallos: investigar
-192.0.2.15     0 fallos
-192.0.2.22     1 fallos

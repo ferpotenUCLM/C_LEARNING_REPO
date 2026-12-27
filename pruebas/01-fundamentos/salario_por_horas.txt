@@ -1,2 +1,0 @@
-Horas trabajadas y sueldo por hora:
-HORAS: 40.00  PAGO POR HORA: 12.50  SALARIO FINAL: 500.00
