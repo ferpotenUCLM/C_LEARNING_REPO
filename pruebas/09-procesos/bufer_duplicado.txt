@@ -1,4 +1,0 @@
-[se repite] hijo
-[se repite] padre
-[una sola vez] hijo
-padre

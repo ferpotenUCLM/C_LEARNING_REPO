@@ -1,3 +1,0 @@
-Valor de a, b, c: 20 20 20
-Valor de d: 26
-Valor de e: 13

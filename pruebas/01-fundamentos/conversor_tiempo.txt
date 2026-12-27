@@ -1,2 +1,0 @@
-Introduce la cantidad de años:
-años: 2.00 meses: 24.00 semanas: 104.29 días: 730.00 horas: 17520.00

@@ -1,9 +1,0 @@
-10! = 3628800
-mcd(48, 36) = 12
- 1. disco 1: A -> C
- 2. disco 2: A -> B
- 3. disco 1: C -> B
- 4. disco 3: A -> C
- 5. disco 1: B -> A
- 6. disco 2: B -> C
- 7. disco 1: A -> C

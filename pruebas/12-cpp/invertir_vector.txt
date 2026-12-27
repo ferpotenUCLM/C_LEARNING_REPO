@@ -1,2 +1,0 @@
-Tamaño del vector y sus valores:
-5 4 3 2 1 
