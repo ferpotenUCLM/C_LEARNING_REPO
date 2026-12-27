@@ -1,4 +1,0 @@
-   100 dardos: pi = 3.1200
-  1000 dardos: pi = 3.1120
- 10000 dardos: pi = 3.1252
-100000 dardos: pi = 3.1443

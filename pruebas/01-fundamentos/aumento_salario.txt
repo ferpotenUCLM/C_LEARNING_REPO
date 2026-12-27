@@ -1,2 +1,0 @@
-Nombre y salario del trabajador:
-Ana cobraba 1500.00, con el aumento cobra 1650.00, total aumentado: 150.00

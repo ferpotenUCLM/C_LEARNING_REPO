@@ -1,3 +1,0 @@
-El hijo 0 terminó con código 10
-El hijo 1 terminó con código 20
-El hijo 2 terminó con código 30

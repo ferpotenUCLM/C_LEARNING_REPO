@@ -1,3 +1,0 @@
-Edad, nota media e inicial del apellido:
-Nombre completo:
-Bienvenido, Fernando P. (P). Tienes 21 años y un 7.85 de media.

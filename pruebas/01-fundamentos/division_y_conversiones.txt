@@ -1,6 +1,0 @@
-7 / 9          = 0
-(double)7 / 9  = 0.778
-(double)(7/9)  = 0.000  <- la conversión llega tarde
--7 / 2 = -3 y -7 % 2 = -1  (trunca hacia cero)
-int n = 3.99 guarda 3; (unsigned char)300 guarda 44
-'A' + 1 = 66, que es la letra B

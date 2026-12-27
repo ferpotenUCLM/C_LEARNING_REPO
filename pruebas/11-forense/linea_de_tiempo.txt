@@ -1,5 +1,0 @@
-2024-10-14 09:30  FAT       modificado LISTA.TXT
-2024-10-16 23:12  registro  USB conectado, serie 0x9F31
-2024-10-16 23:30  FAT       modificado ?LAN.TXT (borrado)
-2024-10-16 23:41  registro  USB desconectado
-2024-10-17 08:30  FAT       creado FOTO.DAT
