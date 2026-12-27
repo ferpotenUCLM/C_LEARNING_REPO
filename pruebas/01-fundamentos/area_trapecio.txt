@@ -1,2 +1,0 @@
-Base mayor, base menor y altura:
-Bases 6.00 y 4.00, altura 3.00: el área es 15.00
