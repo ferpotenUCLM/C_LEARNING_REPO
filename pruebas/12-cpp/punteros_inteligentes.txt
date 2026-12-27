@@ -1,4 +1,0 @@
-1 2 3 ~1 ~2 ~3 
-dueños: 2
-dueños: 1
-¿sigue vivo? no

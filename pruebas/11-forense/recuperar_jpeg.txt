@@ -1,3 +1,0 @@
-recuperado_1.jpg: desplazamiento 7717 (sector 15), 300 bytes
-recuperado_2.jpg: desplazamiento 11465 (sector 22), 650 bytes
-Imágenes encontradas: 2

@@ -1,2 +1,0 @@
-Dame un número para sumar:
-Con bucle: 5050. Con n(n+1)/2: 5050
