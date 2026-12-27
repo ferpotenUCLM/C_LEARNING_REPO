@@ -1,3 +1,0 @@
-Escribe el número
-Valor antes de la función: 5
-Valor después de la función: 15
