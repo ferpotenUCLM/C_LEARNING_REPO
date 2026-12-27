@@ -1,4 +1,0 @@
-vacaciones.jpg   -> JPEG
-factura.pdf      -> EXE de Windows
-notas.txt        -> ZIP, DOCX o APK
-logo.png         -> PNG

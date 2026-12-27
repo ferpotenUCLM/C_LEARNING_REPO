@@ -1,2 +1,0 @@
-Hijo:  x = 101
-Padre: x = 1 (no ha cambiado)

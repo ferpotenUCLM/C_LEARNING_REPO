@@ -1,2 +1,0 @@
-Hilo 0: firma JPEG en 7717
-Hilo 1: firma JPEG en 11465
