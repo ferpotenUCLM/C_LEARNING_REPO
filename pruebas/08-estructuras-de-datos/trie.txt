@@ -1,4 +1,0 @@
-Palabras que empiezan por «ma»:
-  macro
-  main
-  malloc

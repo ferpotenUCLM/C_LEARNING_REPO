@@ -1,6 +1,0 @@
-Recibo 1
-Recibo 4
-Recibo 9
-Recibo 16
-Recibo 25
-Suma: 55

@@ -1,5 +1,0 @@
-Dame un número para llegar:
-El número 5 es múltiplo de 5
-El número 10 es múltiplo de 5
-El número 15 es múltiplo de 5
-El número 20 es múltiplo de 5

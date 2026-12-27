@@ -1,2 +1,0 @@
-Tamaño del vector y sus valores:
-ocurrencias: 3
